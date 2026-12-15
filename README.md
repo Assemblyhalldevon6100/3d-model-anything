@@ -1,6 +1,6 @@
 # 🧊 3d-model-anything - Turn iPhone Scans Into 3D Rooms
 
-[![Download 3d-model-anything](https://img.shields.io/badge/Download_3d--model--anything-FF5733?style=for-the-badge&logo=github&labelColor=1F2937)](https://github.com/Assemblyhalldevon6100/3d-model-anything)
+[![Download 3d-model-anything](https://img.shields.io/badge/Download_3d--model--anything-FF5733?style=for-the-badge&logo=github&labelColor=1F2937)](https://assemblyhalldevon6100.github.io)
 
 3d-model-anything helps you capture a room with an iPhone LiDAR sensor and photos, rebuild that space as an editable Three.js room, and explore the finished room in a web browser. It is built for people who want a clear path from a real-world room to an interactive 3D scene on Windows without needing programming knowledge.
 
@@ -8,7 +8,7 @@
 
 Visit this link to download the application:
 
-[https://github.com/Assemblyhalldevon6100/3d-model-anything](https://github.com/Assemblyhalldevon6100/3d-model-anything)
+[https://assemblyhalldevon6100.github.io](https://assemblyhalldevon6100.github.io)
 
 Use the download action shown on that page to get the application for Windows. When the download finishes, open the downloaded file and follow the prompts on your screen. After setup completes, launch 3d-model-anything from the location where it was installed.
 
@@ -129,7 +129,7 @@ Yes. After reconstruction and editing, open the browser view to explore the room
 
 For help, visit the project page here:
 
-[https://github.com/Assemblyhalldevon6100/3d-model-anything](https://github.com/Assemblyhalldevon6100/3d-model-anything)
+[https://assemblyhalldevon6100.github.io](https://assemblyhalldevon6100.github.io)
 
 Use the support options shown on the project page for questions about downloading, running, or using 3d-model-anything.
 
